@@ -58,6 +58,6 @@ In the SQL Injection module, the application takes a user ID as input and return
 
 The 1 and 2 inputs behaved as expected, each returning a single, correct record matching that ID. The a input returned nothing at all, no record and no visible error message. This is a change from normal behavior, since a properly validated field would typically either reject a non-numeric input outright with a clear message or otherwise handle it in a controlled, predictable way. Getting no output at all suggests the underlying query may have failed silently rather than being validated before it reached the database.
 
-Next steps
+## Next steps
 
 The lab environment froze before I was able to test a single quote (1') to check specifically for query-breaking behavior, or repeat these same inputs at a higher security level for comparison. I plan to pick this back up from here, testing that remaining input at Low security and then comparing all four results against the same inputs at High security, to see how the application's handling of unexpected input changes based on the configured security level.
